@@ -161,10 +161,39 @@ footer a {
     color: burlywood;
     text-decoration: none;
 }
-nav, nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    height: auto;
-    width: auto;
+@media (max-width: 600px) {
+    * {
+        box-sizing: border-box;
+    }
+    header, header nav {
+        width: 100% !important;
+        height: auto !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    header nav {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center;
+    }
+    header nav ul {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center;
+        gap: 10px;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    header nav li {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    header nav a {
+        font-size: 14px !important;
+        padding: 5px !important;
+        margin: 0 !important;
+    }
+    #gallery {
+        grid-template-columns: 1fr !important;
+    }
 }
