@@ -161,3 +161,10 @@ footer a {
     color: burlywood;
     text-decoration: none;
 }
+nav, nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+    width: auto;
+}
